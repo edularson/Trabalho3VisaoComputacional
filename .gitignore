@@ -1,0 +1,16 @@
+# Ignore everything by default
+*
+
+# Allow directory traversal
+!*/
+
+# Whitelist what we want to track
+!*.py
+!requirements.txt
+!.gitignore
+
+# But keep these ignored
+venv/
+__pycache__/
+.DS_Store
+*.zip

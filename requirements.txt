@@ -1,0 +1,5 @@
+pyvista
+scikit-image
+scipy
+Pillow
+numpy
